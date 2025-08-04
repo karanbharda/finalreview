@@ -1,0 +1,620 @@
+
+[20250731_144023] Analysis for RELIANCE.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for RELIANCE INDUSTRIES LTD (RELIANCE.NS): STRONG SELL
+Current Price: Rs.1394.40
+
+Buy Score: -0.485, Sell Score: 0.585
+
+Bearish Factors:
+- Price is above the 200-day SMA, suggesting potential overvaluation.
+- Negative market sentiment from news and social media.
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0124 (higher values indicate higher risk)
+- Sector: Energy
+- Industry: Oil & Gas Refining & Marketing
+
+Prediction Days: 30
+Current Price (USD): 15.91
+Predicted Price (USD): 1407.2546702267562
+Predicted Change (%): 8745.10
+Confidence Score: -0.03422877188337803
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 1869.2060466459327
+  mae:
+    Score: 22.90509692631579
+  r2:
+    Score: -0.03422877188337803
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: BUY
+  Performance (%): 24.150606214475193
+  Average Reward: 1641934.5607192586
+  Average Events/Episode: 137.0
+  Actions Distribution:
+    hold: 0.9313
+    buy: 0.0415
+    sell: 0.0272
+  RL Epoch Logs:
+    Episode 10: Reward = 10096649.57, Avg Reward = 1641934.56, Events = 133
+
+[20250731_150829] Analysis for RELIANCE.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for RELIANCE INDUSTRIES LTD (RELIANCE.NS): STRONG SELL
+Current Price: Rs.1390.00
+
+Buy Score: -0.467, Sell Score: 0.567
+
+Bearish Factors:
+- Price is above the 200-day SMA, suggesting potential overvaluation.
+- Negative market sentiment from news and social media.
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0125 (higher values indicate higher risk)
+- Sector: Energy
+- Industry: Oil & Gas Refining & Marketing
+
+Prediction Days: 30
+Current Price (USD): 15.84
+Predicted Price (USD): 1403.0458619406854
+Predicted Change (%): 8757.61
+Confidence Score: -0.10146176505432325
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 1679.4800286916604
+  mae:
+    Score: 20.9082226999825
+  r2:
+    Score: -0.10146176505432325
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: HOLD
+  Performance (%): -0.5892999999999737
+  Average Reward: -2175190.332849755
+  Average Events/Episode: 148.5
+  Actions Distribution:
+    hold: 0.9354
+    buy: 0.0426
+    sell: 0.0220
+  RL Epoch Logs:
+    Episode 10: Reward = -4128175.27, Avg Reward = -2175190.33, Events = 145
+
+[20250731_152121] Analysis for RELIANCE.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for RELIANCE INDUSTRIES LTD (RELIANCE.NS): STRONG SELL
+Current Price: Rs.1389.00
+
+Buy Score: -0.475, Sell Score: 0.575
+
+Bearish Factors:
+- Price is above the 200-day SMA, suggesting potential overvaluation.
+- Negative market sentiment from news and social media.
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0125 (higher values indicate higher risk)
+- Sector: Energy
+- Industry: Oil & Gas Refining & Marketing
+
+Prediction Days: 30
+Current Price (USD): 15.85
+Predicted Price (USD): 1403.592733276026
+Predicted Change (%): 8755.47
+Confidence Score: -0.02052204474187258
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 3157.2090478923665
+  mae:
+    Score: 29.47345070810553
+  r2:
+    Score: -0.02052204474187258
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: SELL
+  Performance (%): -13.325811955419237
+  Average Reward: 3277309.519639124
+  Average Events/Episode: 147.0
+  Actions Distribution:
+    hold: 0.9243
+    buy: 0.0473
+    sell: 0.0284
+  RL Epoch Logs:
+    Episode 10: Reward = 6014415.56, Avg Reward = 3277309.52, Events = 153
+
+[20250731_152329] Analysis for TCS.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for TATA CONSULTANCY SERV LT (TCS.NS): STRONG SELL
+Current Price: Rs.3036.40
+
+Buy Score: -0.733, Sell Score: 0.833
+
+Bearish Factors:
+- Stock is in a downtrend (50-day SMA < 200-day SMA).
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0091 (higher values indicate higher risk)
+- Sector: Technology
+- Industry: Information Technology Services
+
+Prediction Days: 30
+Current Price (USD): 34.65
+Predicted Price (USD): 3056.560812278636
+Predicted Change (%): 8721.24
+Confidence Score: -0.0335853809013702
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 11115.943792160788
+  mae:
+    Score: 47.053691810691625
+  r2:
+    Score: -0.0335853809013702
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: HOLD
+  Performance (%): -2.8246025945251314
+  Average Reward: -70300.987135184
+  Average Events/Episode: 150.3
+  Actions Distribution:
+    hold: 0.9367
+    buy: 0.0431
+    sell: 0.0202
+  RL Epoch Logs:
+    Episode 10: Reward = -6131957.83, Avg Reward = -70300.99, Events = 149
+
+[20250731_152531] Analysis for HDFCBANK.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for HDFC BANK LTD (HDFCBANK.NS): STRONG SELL
+Current Price: Rs.2018.90
+
+Buy Score: -0.423, Sell Score: 0.523
+
+Bearish Factors:
+- Price is above the 200-day SMA, suggesting potential overvaluation.
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0088 (higher values indicate higher risk)
+- Sector: Financial Services
+- Industry: Banks - Regional
+
+Prediction Days: 30
+Current Price (USD): 23.04
+Predicted Price (USD): 2016.6315624414017
+Predicted Change (%): 8652.74
+Confidence Score: -0.0025889525270332836
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 5229.01518545484
+  mae:
+    Score: 26.80319990213054
+  r2:
+    Score: -0.0025889525270332836
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: HOLD
+  Performance (%): -1.177653118533417
+  Average Reward: -1635892.097134987
+  Average Events/Episode: 144.1
+  Actions Distribution:
+    hold: 0.9194
+    buy: 0.0511
+    sell: 0.0296
+  RL Epoch Logs:
+    Episode 10: Reward = -8370807.89, Avg Reward = -1635892.10, Events = 144
+
+[20250731_152739] Analysis for INFY.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for INFOSYS LIMITED (INFY.NS): STRONG SELL
+Current Price: Rs.1509.00
+
+Buy Score: -0.613, Sell Score: 0.713
+
+Bearish Factors:
+- Stock is in a downtrend (50-day SMA < 200-day SMA).
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0105 (higher values indicate higher risk)
+- Sector: Technology
+- Industry: Information Technology Services
+
+Prediction Days: 30
+Current Price (USD): 17.22
+Predicted Price (USD): 1518.9237572458449
+Predicted Change (%): 8720.70
+Confidence Score: -0.012925786804418804
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 1626.9869410962608
+  mae:
+    Score: 14.949334395932185
+  r2:
+    Score: -0.012925786804418804
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: BUY
+  Performance (%): 16.291500341606778
+  Average Reward: -3599863.903024801
+  Average Events/Episode: 152.2
+  Actions Distribution:
+    hold: 0.9438
+    buy: 0.0214
+    sell: 0.0348
+  RL Epoch Logs:
+    Episode 10: Reward = -1491756.71, Avg Reward = -3599863.90, Events = 162
+
+[20250731_152951] Analysis for ICICIBANK.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for ICICI BANK LTD. (ICICIBANK.NS): STRONG SELL
+Current Price: Rs.1480.60
+
+Buy Score: -0.487, Sell Score: 0.587
+
+Bearish Factors:
+- Price is above the 200-day SMA, suggesting potential overvaluation.
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0084 (higher values indicate higher risk)
+- Sector: Financial Services
+- Industry: Banks - Regional
+
+Prediction Days: 30
+Current Price (USD): 16.9
+Predicted Price (USD): 1478.5056128234553
+Predicted Change (%): 8648.55
+Confidence Score: 0.002612589231358542
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 2423.2292943672983
+  mae:
+    Score: 22.076108111156984
+  r2:
+    Score: 0.002612589231358542
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: SELL
+  Performance (%): -12.949244230928992
+  Average Reward: 487884.7955242695
+  Average Events/Episode: 149.9
+  Actions Distribution:
+    hold: 0.9212
+    buy: 0.0467
+    sell: 0.0320
+  RL Epoch Logs:
+    Episode 10: Reward = 4256324.72, Avg Reward = 487884.80, Events = 139
+
+[20250731_153201] Analysis for KOTAKBANK.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for KOTAK MAHINDRA BANK LTD (KOTAKBANK.NS): STRONG SELL
+Current Price: Rs.1980.00
+
+Buy Score: -0.358, Sell Score: 0.458
+
+Bearish Factors:
+- Price is above the 200-day SMA, suggesting potential overvaluation.
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0179 (higher values indicate higher risk)
+- Sector: Financial Services
+- Industry: Banks - Regional
+
+Prediction Days: 30
+Current Price (USD): 22.6
+Predicted Price (USD): 1966.64718317013
+Predicted Change (%): 8601.98
+Confidence Score: -0.038563130630696385
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 5100.05101423624
+  mae:
+    Score: 35.262800744718035
+  r2:
+    Score: -0.038563130630696385
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: HOLD
+  Performance (%): -1.2825727882087812
+  Average Reward: 673885.6948518238
+  Average Events/Episode: 151.2
+  Actions Distribution:
+    hold: 0.9239
+    buy: 0.0360
+    sell: 0.0401
+  RL Epoch Logs:
+    Episode 10: Reward = -128904.86, Avg Reward = 673885.69, Events = 170
+
+[20250731_153416] Analysis for BHARTIARTL.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for BHARTI AIRTEL LIMITED (BHARTIARTL.NS): STRONG SELL
+Current Price: Rs.1914.30
+
+Buy Score: -0.424, Sell Score: 0.524
+
+Bearish Factors:
+- Price is above the 200-day SMA, suggesting potential overvaluation.
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0130 (higher values indicate higher risk)
+- Sector: Communication Services
+- Industry: Telecom Services
+
+Prediction Days: 30
+Current Price (USD): 21.85
+Predicted Price (USD): 1929.1417548986292
+Predicted Change (%): 8729.02
+Confidence Score: -0.0069126658466827084
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 4820.3100716371
+  mae:
+    Score: 31.148138463040578
+  r2:
+    Score: -0.0069126658466827084
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: HOLD
+  Performance (%): -3.2212406678115806
+  Average Reward: -597788.3591766508
+  Average Events/Episode: 150.3
+  Actions Distribution:
+    hold: 0.9386
+    buy: 0.0320
+    sell: 0.0294
+  RL Epoch Logs:
+    Episode 10: Reward = 2274032.43, Avg Reward = -597788.36, Events = 157
+
+[20250731_153621] Analysis for ITC.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for ITC LTD (ITC.NS): STRONG SELL
+Current Price: Rs.411.95
+
+Buy Score: -0.796, Sell Score: 0.896
+
+Bearish Factors:
+- Stock is in a downtrend (50-day SMA < 200-day SMA).
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0060 (higher values indicate higher risk)
+- Sector: Consumer Defensive
+- Industry: Tobacco
+
+Prediction Days: 30
+Current Price (USD): 4.7
+Predicted Price (USD): 407.18187945799065
+Predicted Change (%): 8563.44
+Confidence Score: -0.13202971539993102
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 237.87470437778165
+  mae:
+    Score: 8.695637346812616
+  r2:
+    Score: -0.13202971539993102
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: HOLD
+  Performance (%): 2.7137802734571306
+  Average Reward: 939513.0874482163
+  Average Events/Episode: 148.6
+  Actions Distribution:
+    hold: 0.9319
+    buy: 0.0347
+    sell: 0.0334
+  RL Epoch Logs:
+    Episode 10: Reward = 3055617.56, Avg Reward = 939513.09, Events = 150
+
+[20250731_153833] Analysis for SBIN.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for STATE BANK OF INDIA (SBIN.NS): STRONG SELL
+Current Price: Rs.796.55
+
+Buy Score: -0.275, Sell Score: 0.375
+
+Bearish Factors:
+- Price is above the 200-day SMA, suggesting potential overvaluation.
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0085 (higher values indicate higher risk)
+- Sector: Financial Services
+- Industry: Banks - Regional
+
+Prediction Days: 30
+Current Price (USD): 9.09
+Predicted Price (USD): 799.8127532435965
+Predicted Change (%): 8698.82
+Confidence Score: -0.01864494044589393
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 649.7959150503351
+  mae:
+    Score: 10.197206019877486
+  r2:
+    Score: -0.01864494044589393
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: SELL
+  Performance (%): -6.582257250379116
+  Average Reward: 868600.0754757276
+  Average Events/Episode: 149.8
+  Actions Distribution:
+    hold: 0.9266
+    buy: 0.0387
+    sell: 0.0347
+  RL Epoch Logs:
+    Episode 10: Reward = 2767279.33, Avg Reward = 868600.08, Events = 155
+
+[20250731_154101] Analysis for HINDUNILVR.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for HINDUSTAN UNILEVER LTD. (HINDUNILVR.NS): STRONG SELL
+Current Price: Rs.2521.20
+
+Buy Score: -0.466, Sell Score: 0.566
+
+Bearish Factors:
+- Price is above the 200-day SMA, suggesting potential overvaluation.
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0134 (higher values indicate higher risk)
+- Sector: Consumer Defensive
+- Industry: Household & Personal Products
+
+Prediction Days: 30
+Current Price (USD): 28.79
+Predicted Price (USD): 2479.7796577438494
+Predicted Change (%): 8513.34
+Confidence Score: -0.15024816313839606
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 6758.1500090249265
+  mae:
+    Score: 45.64977438507895
+  r2:
+    Score: -0.15024816313839606
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: SELL
+  Performance (%): -12.262383776570116
+  Average Reward: 4063956.7686575605
+  Average Events/Episode: 146.3
+  Actions Distribution:
+    hold: 0.9533
+    buy: 0.0214
+    sell: 0.0254
+  RL Epoch Logs:
+    Episode 10: Reward = 3590519.61, Avg Reward = 4063956.77, Events = 165
+
+[20250731_154337] Analysis for BAJFINANCE.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for BAJAJ FINANCE LIMITED (BAJFINANCE.NS): STRONG SELL
+Current Price: Rs.881.20
+
+Buy Score: -0.300, Sell Score: 0.400
+
+Bearish Factors:
+- Price is above the 200-day SMA, suggesting potential overvaluation.
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0157 (higher values indicate higher risk)
+- Sector: Financial Services
+- Industry: Credit Services
+
+Prediction Days: 30
+Current Price (USD): 10.06
+Predicted Price (USD): 892.8478596444502
+Predicted Change (%): 8775.23
+Confidence Score: -0.002681455218342732
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 1105.931649071205
+  mae:
+    Score: 13.827101793849078
+  r2:
+    Score: -0.002681455218342732
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: SELL
+  Performance (%): -14.472303228316175
+  Average Reward: 101819.28725657015
+  Average Events/Episode: 146.4
+  Actions Distribution:
+    hold: 0.9399
+    buy: 0.0320
+    sell: 0.0280
+  RL Epoch Logs:
+    Episode 10: Reward = -5004394.96, Avg Reward = 101819.29, Events = 130
+
+[20250731_154619] Analysis for ASIANPAINT.NS
+==================================================
+Stock Analysis Report
+==================================================
+Recommendation for ASIAN PAINTS LIMITED (ASIANPAINT.NS): STRONG SELL
+Current Price: Rs.2396.10
+
+Buy Score: -0.755, Sell Score: 0.855
+
+Bearish Factors:
+- Price is above the 200-day SMA, suggesting potential overvaluation.
+- Stock is in a downtrend (50-day SMA < 200-day SMA).
+- Negative risk-adjusted return (Sharpe Ratio).
+
+Risk Assessment:
+- Volatility: 0.0110 (higher values indicate higher risk)
+- Sector: Basic Materials
+- Industry: Specialty Chemicals
+
+Prediction Days: 30
+Current Price (USD): 27.35
+Predicted Price (USD): 2408.130839004481
+Predicted Change (%): 8704.87
+Confidence Score: -0.06897761249956957
+Pattern: Technical and Sentiment Analysis
+Model Scores:
+  mse:
+    Score: 5280.995621689725
+  mae:
+    Score: 32.25605475343385
+  r2:
+    Score: -0.06897761249956957
+Best Model: Stacking Ensemble
+Reinforcement Learning Results:
+  Recommendation: SELL
+  Performance (%): -15.606323807501814
+  Average Reward: 983509.1838890084
+  Average Events/Episode: 146.1
+  Actions Distribution:
+    hold: 0.9399
+    buy: 0.0360
+    sell: 0.0240
+  RL Epoch Logs:
+    Episode 10: Reward = -243633.66, Avg Reward = 983509.18, Events = 148
